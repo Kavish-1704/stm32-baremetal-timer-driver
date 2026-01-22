@@ -1,0 +1,9 @@
+# STM32 Garbage
+Debug/
+Release/
+.settings/
+*.ioc
+.mxproject
+
+# Mac Garbage
+.DS_Store
