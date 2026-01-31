@@ -1,9 +1,12 @@
-# STM32 Garbage
+# STM32CubeIDE Build Folders
 Debug/
 Release/
-.settings/
-*.ioc
-.mxproject
+build/
+*.elf
+*.bin
+*.hex
+*.map
+*.o
 
-# Mac Garbage
+# OS Junk
 .DS_Store
